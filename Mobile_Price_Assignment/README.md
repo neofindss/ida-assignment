@@ -2,6 +2,14 @@
 
 **BITS Pilani — Work Integrated Learning Programmes Division**
 **Course:** Introduction to Data Science (S2-25 / CCZG532 / CSIZG532)
+**Group 7**
+
+| Name | ID |
+|------|-----|
+| Nikhilesh | 2025MT03006 |
+| Kartiki Dhamanekar | 2024MT03593 |
+| Ankit Kumar | 2024MT03540 |
+
 
 ---
 

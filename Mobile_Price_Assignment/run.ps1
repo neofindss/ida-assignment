@@ -52,7 +52,17 @@ if (-not (Test-Path $PythonExe)) {
 Write-Step "Installing dependencies..."
 
 & $PipExe install --quiet --upgrade pip
-& $PipExe install --quiet -r (Join-Path $ProjectDir "requirements.txt")
+& $PipExe install --quiet `
+    pandas `
+    numpy `
+    scikit-learn `
+    matplotlib `
+    seaborn `
+    streamlit `
+    joblib `
+    nbconvert `
+    nbclient `
+    ipykernel
 
 if ($LASTEXITCODE -ne 0) {
     Write-Error "Dependency installation failed."
